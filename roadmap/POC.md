@@ -4,7 +4,11 @@
   <img height="400px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/diagram.svg" alt="Diagrama de arquitectura" />
 </p>
 
+> TODO: referencias, nombres e interacción entre tecnologías.
+
 # Casos de Uso
+
+> TODO: diagrama de casos de uso
 
 ## `CU-00`
 
