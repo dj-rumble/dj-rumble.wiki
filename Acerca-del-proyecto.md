@@ -1,4 +1,4 @@
-# Acerca del Proyecto
+# Dj Rumble
 
 ## Motivación
 
