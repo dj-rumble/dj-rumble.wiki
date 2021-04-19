@@ -6,13 +6,13 @@
 
 # Casos de Uso
 
-## `CU-01`
+## `CU-00`
 
 > *Como usuarix quiero entrar a una sala para poder ver un video.*
 
 ### Actores
 
-+ Usuarix anónimx (`ACT-00`)
++ Usuarix anónimx `ACT-00`
 
 ### Descripción del escenario
 
@@ -28,14 +28,14 @@
 
 1. Si la sala ingresada mediante url no es válida, el cliente web es redireccionado a una página de error.
 
-## `CU-02`
+## `CU-01`
 
 > *Como usuario quiero un listado en la pantalla para poder ver lxs usuarixs conectadxs.*
 
 ### Actores
 
-+ Usuarix anónimx (`ACT-00`)
-+ Usuarix anónimx (`ACT-01`)
++ Usuarix anónimx `ACT-00`
++ Usuarix anónimx `ACT-01`
 
 ### Descripción del escenario
 
