@@ -6,7 +6,7 @@
 
 ## Indice
 
-1. Acerca del proyecto
+1. [[Acerca del proyecto|Acerca-del-proyecto]]
 2. Características Técnicas
 3. Entregas y Roadmap
     + Prueba de concepto
