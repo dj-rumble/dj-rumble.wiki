@@ -1,7 +1,7 @@
 # Arquitectura
 
 <p style="text-align: center">
-  <img height="256px" src="diagram.svg" alt="Diagrama de arquitectura" />
+  <img height="400px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/diagram.svg" alt="Diagrama de arquitectura" />
 </p>
 
 # Casos de Uso
