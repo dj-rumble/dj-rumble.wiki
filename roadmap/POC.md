@@ -1,6 +1,6 @@
 # Arquitectura
 
-DjRumble es un proyecto pensado para correr en navegadores web. El cliente de javascript envía y recibe con la librería Phoenix Framework y ésta, a su vez, interactúa con sockets del servidor para recibir o devolver información.
+DjRumble es un proyecto pensado para correr en navegadores web. El cliente de javascript envía y recibe eventos y respuestas con la a través de la librería Phoenix Framework y ésta, a su vez, interactúa con sockets del servidor para recibir o devolver información.
 
 El servidor de Elixir está configurado para persistir información a través de una base de datos de Postgres.
 
