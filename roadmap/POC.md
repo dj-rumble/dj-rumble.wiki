@@ -1,7 +1,11 @@
 # Arquitectura
 
+DjRumble es un proyecto pensado para correr en navegadores web. El cliente de javascript envía y recibe con la librería Phoenix Framework y ésta, a su vez, interactúa con sockets del servidor para recibir o devolver información.
+
+El servidor de Elixir está configurado para persistir información a través de una base de datos de Postgres.
+
 <p style="text-align: center">
-  <img height="400px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/diagram.png" alt="Diagrama de arquitectura" />
+  <img height="400px" src="diagram.png" alt="Diagrama de arquitectura" />
 </p>
 
 # Casos de Uso
