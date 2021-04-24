@@ -1,14 +1,14 @@
 # Arquitectura
 
 <p style="text-align: center">
-  <img height="400px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/diagram.svg" alt="Diagrama de arquitectura" />
+  <img height="400px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/diagram.png" alt="Diagrama de arquitectura" />
 </p>
-
-> TODO: referencias, nombres e interacción entre tecnologías.
 
 # Casos de Uso
 
-> TODO: diagrama de casos de uso
+<p style="text-align: left; padding-bottom: 5px; padding-top: 5px">
+  <img height="150px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/poc-use-cases.png" alt="Diagrama de arquitectura" />
+</p>
 
 ## `CU-00`
 
