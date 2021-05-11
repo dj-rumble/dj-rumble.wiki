@@ -10,7 +10,7 @@
 2. [[Características Técnicas|Características-técnicas]]
 3. Entregas y Roadmap
     + [[Prueba de concepto|POC]]
-    + Entrega 1
+    + [[Entrega 1|Entrega-1]]
     + Entrega 2
     + Entrega 3
     + Entrega 4
