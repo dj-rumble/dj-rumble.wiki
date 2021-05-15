@@ -1,3 +1,17 @@
+# Arquitectura
+
+<p style="text-align: center">
+  <img height="400px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-1-architecture-dragram.png" alt="Diagrama de arquitectura" />
+</p>
+
+Esta entrega integra vistas estáticas correspondientes a la gestión de cuentas de usuarix, los controladores de éstas vistas y nuevos modelos que representan cuentas de usuarix y tokens de acceso.
+
+En éste diagrama se observa la colaboración entre cliente y servidor mediante dos estrategias distintas: websockets y pedidos a través del protocolo HTTP. Las vistas de autenticación, registro, recupero de contraseña son estáticas. Toda interacción entre cliente y servidor se ve intervenida por controladores de registro, autenticación, recupero de contraseña y edición de información de usuario. Los controladores validan los argumentos de cada pedido, interactúa con los modelos mediante repositorios y finalmente se persiste en las tablas correspondientes de la base de datos.
+
+Por otro lado, las vistas dinámicas siguen interactuando de la misma forma que antes, mediante subscripciones y mensajes de sockets entre cliente y servidor. Cada Live View se puede comprender como un proceso dedicado para cada cliente que estableció una conexión por socket. Estos procesos permiten la transmisión y entrega de directa de información entre ambas partes: listado de salas, listado de videos dentro de una sala, búsquedas dinámicas a través de formularios, eventos de click.
+
+En esta entrega las vistas dinámicas o Live Views interactúan directamente con los repositorios de salas, videos y la relación entre éstos. En próximas entregas, los procesos dedicados de cada vista dinámica deberán interactuar con otros procesos específicos que tendrán acceso a módulos específicos del dominio. De ésta manera se logra un primer acercamiento a la misión de minimizar la carga de responsabilidad de las vistas dinámicas y poder así elaborar módulos específicos con tareas puntuales y minimizar interacciones con múltiples repositorios.
+
 # Casos de Uso
 
 <p style="text-align: left; padding-bottom: 5px; padding-top: 5px">
