@@ -49,3 +49,4 @@
 1. Si el nombre de usuarix ingresado ya existe, al realizar click en `Register` el formulario indicará que el nombre de usuarix no se encuentra disponible.
 2. Si el email ingresado ya existe, al realizar click en `Register` el formulario indicará que el email no se encuentra disponible.
 3. Si la contraseña ingresada es demasiado corta, al realizar click en `Register` el formulario le indicará las características de una contraseña válida.
+
