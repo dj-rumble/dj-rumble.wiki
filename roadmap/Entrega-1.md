@@ -1,7 +1,7 @@
 # Arquitectura
 
 <p style="text-align: center">
-  <img height="400px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-1-architecture-dragram.png" alt="Diagrama de arquitectura" />
+  <img height="600px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-1-architecture-dragram.png" alt="Diagrama de arquitectura" />
 </p>
 
 Esta entrega integra vistas estáticas correspondientes a la gestión de cuentas de usuarix, los controladores de éstas vistas y nuevos modelos que representan cuentas de usuarix y tokens de acceso.
@@ -15,7 +15,7 @@ En esta entrega las vistas dinámicas o Live Views interactúan directamente con
 # Casos de Uso
 
 <p style="text-align: left; padding-bottom: 5px; padding-top: 5px">
-  <img height="150px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-1-use-cases.png" alt="Diagrama de arquitectura" />
+  <img height="300px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-1-use-cases.png" alt="Diagrama de arquitectura" />
 </p>
 
 ## `CU-02`
