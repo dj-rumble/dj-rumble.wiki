@@ -1,1 +1,13 @@
 # Desafíos y dificultades
+
+## Modularización de responsabilidades
+
+El concepto de `LiveView` está relacionado con el de `Controller`. Se puede pensar que un `Controller` es un middleware entre un endpoint de una API REST y el negocio de un dominio particular. En el caso de Phoenix, una `LiveView` es un middleware entre un endpoint de websockets y el negocio de un dominio. Una `LiveView` se puede pensar como un proceso que está activo mientras una sesión de navegador esté activa.
+
+Generalmente, cuando una sesión se inicia, la aplicación interactúa con las demás sesiones activas compartiendo información, enviando eventos de `play`, enviando mensajes de chat, etc. En un principio, una sesión realizaba un pedido al servidor, mediante websockets, y la `LiveView` se encargaba de contactarse con los otros procesos `LiveView` mediante broadcasting o mensajes directos. Esto de a poco dejaba menos espacio de escalabilidad: todos los mensajes se procesaban en un mismo lugar, solicitudes con distintos propósitos convivían en el mismo espacio, la `LiveView` comenzaba a crecer en términos de carga de código y cantidad de handlers con responsabilidades distintas.
+
+Los `GenServer` aparecieron para solucionar el problema de escalabilidad y ayudar a modularizar el código. Con éstos procesos, las `LiveView` tienen un medio de comunicación para comunicarse con un dominio específica y así poer encapsular el comportamiento en flujos de comunicación de una misma índole.
+
+El problema es que, si bien los procesos de Elixir son "baratos", no parece una buena idea compartir el mismo proceso para sesiones que se comunican por canales distintos. Ejemplo: las sesiones de navegador que ingresan a la Sala A tienen un canal distinto a las sesiones que ingresan a la Sala B. Entonces, empezó la búsqueda de múltiples procesos, encargados de la comunicación en un canal particular y administrados por los procesos [Supervisores](https://hexdocs.pm/elixir/1.12/Supervisor.html). Los procesos Supervisores se encargan de iniciar procesos específicos, y finalizarlos de ser necesario.
+
+El siguiente desafío fue determinar qué mensajes son sincrónicos y cuáles deberían ser asincrónicos. Por ejemplo, yo como usuarix quiero unirme a una sala y recibir una bienvenida. El proceso encargado de recibir mi pedido deberá mantener algún estado o realizar alguna acción cada vez que alguien se conecta, por ejemplo: evaluar si debe o no iniciar una partida. Esa acción no necesariamente debe impactar sobre la sesión de navegador inmediatamente. Mientras tanto no queremos que esxs usuarixs esperen a que el proceso termine de evaluar, entonces es necesario un llamado asincrónico.
