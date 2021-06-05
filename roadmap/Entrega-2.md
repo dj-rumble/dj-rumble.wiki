@@ -1,7 +1,7 @@
 # Arquitectura
 
 <p style="text-align: center">
-  <img height="600px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-2-architecture-dragram.png" alt="Diagrama de arquitectura" />
+  <img height="600px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-2-architecture-diagram.png" alt="Diagrama de arquitectura" />
 </p>
 
 Esta entrega contiene funcionalidades nuevas y mejoras sobre funcionalidades anteriores. Las funcionalidades están representadas en los casos de uso que se detallan a continuación. Por otro lado, las mejoras presentan un cambio de arquitectura que permitirá trabajar con mejor fluidez en las tareas de las próximas entregas. Estas mejoras influyen en la interacción de componentes, envio y recibo de mensajes entre módulos de backend y frontend.

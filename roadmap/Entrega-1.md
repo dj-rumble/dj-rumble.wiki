@@ -1,7 +1,7 @@
 # Arquitectura
 
 <p style="text-align: center">
-  <img height="600px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-1-architecture-dragram.png" alt="Diagrama de arquitectura" />
+  <img height="600px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-1-architecture-diagram.png" alt="Diagrama de arquitectura" />
 </p>
 
 Esta entrega integra vistas estáticas correspondientes a la gestión de cuentas de usuarix, los controladores de éstas vistas y nuevos modelos que representan cuentas de usuarix y tokens de acceso.
