@@ -14,7 +14,7 @@
     + [[Prueba de concepto|POC]]
     + [[Entrega 1|Entrega-1]]
     + [[Entrega 2|Entrega-2]]
-    + Entrega 3
+    + [[Entrega 3|Entrega-3]]
     + Entrega 4
 5. [Board de tareas](https://trello.com/b/9PN6CCug/dj-rumble)
 
