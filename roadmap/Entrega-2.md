@@ -21,7 +21,7 @@ Estas estrategias de servicios se utilizarán durante las próximas entregas par
 # Casos de Uso
 
 <p style="text-align: left; padding-bottom: 5px; padding-top: 5px">
-  <img height="500px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-2-use-cases.png" alt="Diagrama de arquitectura" />
+  <img height="500px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-2-use-cases.png" alt="Diagrama de casos de uso" />
 </p>
 
 ## `CU-04`

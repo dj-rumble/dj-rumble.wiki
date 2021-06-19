@@ -1,8 +1,8 @@
 # Arquitectura
 
-<!-- <p style="text-align: center">
-  <img height="600px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-3-architecture-diagram.png" alt="Diagrama de arquitectura" />
-</p> -->
+<p style="text-align: center">
+  <img height="600px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-2-architecture-diagram.png" alt="Diagrama de arquitectura" />
+</p>
 
 Esta entrega contiene funcionalidades nuevas y mejoras sobre funcionalidades anteriores. Las funcionalidades nuevas están representadas en los casos de uso que se detallan a continuación. Por otro lado, las mejoras presentan cambios en la forma en que algunos componentes se visualizan. También se agregan mejoras que involucran cambios en los permisos de cuentas de usuarix.
 
@@ -12,9 +12,9 @@ Entre las funcionalidades nuevas podemos encontrar el nombre de cuenta de usuari
 
 # Casos de Uso
 
-<!-- <p style="text-align: left; padding-bottom: 5px; padding-top: 5px">
-  <img height="500px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-3-use-cases.png" alt="Diagrama de arquitectura" />
-</p> -->
+<p style="text-align: left; padding-bottom: 5px; padding-top: 5px">
+  <img height="500px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-3-use-cases.png" alt="Diagrama de casos de uso" />
+</p>
 
 ## `CU-05`
 

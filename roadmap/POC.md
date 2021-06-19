@@ -11,7 +11,7 @@ El servidor de Elixir está configurado para persistir información a través de
 # Casos de Uso
 
 <p style="text-align: left; padding-bottom: 5px; padding-top: 5px">
-  <img height="150px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/poc-use-cases.png" alt="Diagrama de arquitectura" />
+  <img height="150px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/poc-use-cases.png" alt="Diagrama de casos de uso" />
 </p>
 
 ## `CU-00`
