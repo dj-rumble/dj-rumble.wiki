@@ -21,8 +21,6 @@ Se ajustaron estilos en el botón de búsqueda y, respetando la misma identidad 
 
 Al finalizar una ronda, si el puntaje es mayor a cero, la animación se activará para todxs lxs participantes de la sala. También es posible ejecutarla de forma manual, mediante el botón rosado, una vez cada 3 segundos.
 
-
-
 # Casos de Uso
 
 <p style="text-align: left; padding-bottom: 5px; padding-top: 5px">

@@ -29,9 +29,86 @@ La implementación del servicio de mensajería permite facilmente agregar y test
 
 ## Mejoras de interfaz de usuarix
 
++ Lista de canciones: indicador de *siguiente video* en el primer video de la lista.
++ Lista de salas: reificación del listado de salas en tarjetas, con indicadores del estado de la sala: *no hay nadie en la sala*, *título del video actual en reproducción*.
++ Ecualizador animado en la barra inferior que representa el video actual en reproducción.
++ Tooltips en las acciones que representen la acción que se dispara al presionar un botón.
++ Las ventanas modales de búsqueda y registro ahora se visualizan cerca del botón que las dispara, de ésta forma la navegación del usuario dismuniye en comparación con la antigua disposición en el borde superior de la pantalla.
+
+## Refactors generales
+
++ Los usuarios ahora pueden votar por única vez durante un video. Una vez que votan, el botón aparece deshabilitado y el servidor de rondas rechaza los pedidos de voto. Anteriormente los votos eran ilimitados.
++ Los mensajes de chat se envían a través de un servicio en lugar de utilizar los procesos exclusivos para cada sesión de cliente.
+
+## Nuevas funcionalidades
+
++ Servicio de chat
++ Alerta de *conectando con servidor* ante pérdidas de conexión.
+
 # Casos de Uso
 
 <p style="text-align: left; padding-bottom: 5px; padding-top: 5px">
   <img height="500px" src="https://github.com/dj-rumble/dj-rumble/wiki/roadmap/entrega-4-use-cases.png" alt="Diagrama de casos de uso" />
 </p>
 
+## `CU-07`
+
+> *Como usuarix quiero saber si se perdió la conexión*
+
+### Actores
+
++ Usuarix anónimx `ACT-00`
+
+### Descripción del escenario
+
+`ACT-00` ingresa al sitio web. Por alguna razón el cliente pierde la conexión con el servidor y `ACT-00` visualiza un mensaje de alerta.
+
+### Secuencia de interacciones
+
+1. `ACT-00` ingresa a la homepage del sitio.
+2. El servidor deja de responder
+3. `ACT-00` observa un mensaje de alerta que representa la carga del sitio en progreso.
+
+## `CU-08` (actualización)
+
+> *Como usuarix quiero poder votar el video actual*
+
+### Actores
+
++ Usuarix anónimo `ACT-00`
++ Usuarix anónimo `ACT-01`
++ Usuarix anónimo `ACT-02`
+
+### Descripción del escenario
+
+`ACT-00`, `ACT-01` y `ACT-02` se encuentran en la misma sala. `ACT-00` presiona uno de los dos botones para votar el video y todos los actores, incluso `ACT-00`, observan que alguien realizó una acción de voto.
+
+### Secuencia de interacciones
+
+1. `ACT-00` ingresa a una sala.
+2. `ACT-01` ingresa a la misma sala.
+3. `ACT-02` ingresa a la misma sala.
+4. `ACT-00` presiona el botón de voto positivo.
+5. `ACT-00` observa una animación que refleja su voto positivo.
+6. `ACT-01` y `ACT-02` observan la misma animación.
+7. `ACT-00`, `ACT-01` y `ACT-02` observan un mensaje de chat que representa la acción realizada por `ACT-00`.
+8. `ACT-00` observa que lso botones de votación ahora se encuentran deshabilitados.
+
+## `CU-09`
+
+> *Como usuarix quiero ver los videos que se reproducen en las salas*
+
+### Actores
+
++ Usuarix anónimo `ACT-00`
++ Usuarix anónimo `ACT-01`
+
+### Descripción del escenario
+
+`ACT-01` ingresa a la homepage y observa que en una sala hay alguien conectado y un video se está reproduciendo.
+
+### Secuencia de interacciones
+
+1. `ACT-00` ingresa a una sala con videos y uno de éstos comienza a reproducirse.
+2. `ACT-01` ingresa a la homepage donde se encuentra el listado de salas.
+3. `ACT-01` observa que en una de las salas hay 1 persona conectada y el título del video que se está reproduciendo en ella.
