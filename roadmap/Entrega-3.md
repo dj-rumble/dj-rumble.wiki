@@ -58,8 +58,8 @@ Al finalizar una ronda, si el puntaje es mayor a cero, la animaci처n se activar�
 
 ### Actores
 
-+ Usuarix an처nimo `ACT-00`
-+ Usuarix an처nimo `ACT-01`
++ Usuarix an처nimx `ACT-00`
++ Usuarix an처nimx `ACT-01`
 
 ### Descripci처n del escenario
 

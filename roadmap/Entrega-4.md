@@ -44,6 +44,7 @@ La implementación del servicio de mensajería permite facilmente agregar y test
 
 + Servicio de chat
 + Alerta de *conectando con servidor* ante pérdidas de conexión.
++ Creación de salas
 
 # Casos de Uso
 
@@ -61,7 +62,7 @@ La implementación del servicio de mensajería permite facilmente agregar y test
 
 ### Descripción del escenario
 
-`ACT-00` ingresa al sitio web. Por alguna razón el cliente pierde la conexión con el servidor y `ACT-00` visualiza un mensaje de alerta.
+`ACT-00` ingresa al sitio web. Por alguna razón el navegador pierde la conexión con el servidor y `ACT-00` visualiza un mensaje de alerta.
 
 ### Secuencia de interacciones
 
@@ -75,9 +76,9 @@ La implementación del servicio de mensajería permite facilmente agregar y test
 
 ### Actores
 
-+ Usuarix anónimo `ACT-00`
-+ Usuarix anónimo `ACT-01`
-+ Usuarix anónimo `ACT-02`
++ Usuarix anónimx `ACT-00`
++ Usuarix anónimx `ACT-01`
++ Usuarix anónimx `ACT-02`
 
 ### Descripción del escenario
 
@@ -100,15 +101,34 @@ La implementación del servicio de mensajería permite facilmente agregar y test
 
 ### Actores
 
-+ Usuarix anónimo `ACT-00`
-+ Usuarix anónimo `ACT-01`
++ Usuarix anónimx `ACT-00`
++ Usuarix anónimx `ACT-01`
 
 ### Descripción del escenario
 
-`ACT-01` ingresa a la homepage y observa que en una sala hay alguien conectado y un video se está reproduciendo.
+`ACT-01` ingresa a la homepage, observa que en una sala hay alguien conectadx y un video se está reproduciendo.
 
 ### Secuencia de interacciones
 
 1. `ACT-00` ingresa a una sala con videos y uno de éstos comienza a reproducirse.
 2. `ACT-01` ingresa a la homepage donde se encuentra el listado de salas.
 3. `ACT-01` observa que en una de las salas hay 1 persona conectada y el título del video que se está reproduciendo en ella.
+
+## `CU-10`
+
+> *Como usuarix quiero crear una sala*
+
+### Actores
+
++ Usuarix anónimx `ACT-00`
+
+### Descripción del escenario
+
+`ACT-00` ingresa a la homepage, presiona un botón para crear una sala, completa el formulario y es redirigidx a la nueva sala.
+
+### Secuencia de interacciones
+
+1. `ACT-00` ingresa a la homepage.
+2. `ACT-00` presiona el botón para crear una sala.
+3. `ACT-00` completa el formulario de creación con nombre e identificaor de dirección de url (slug) y presiona el botón crear.
+4. `ACT-00` es redirigidx a la nueva sala.

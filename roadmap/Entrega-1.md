@@ -43,7 +43,7 @@ En esta entrega las vistas dinámicas o Live Views interactúan directamente con
 
 ### Actores
 
-+ Usuarix anónimo `ACT-00`
++ Usuarix anónimx `ACT-00`
 
 ### Descripción del escenario
 

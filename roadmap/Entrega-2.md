@@ -59,9 +59,9 @@ Estas estrategias de servicios se utilizarán durante las próximas entregas par
 
 ### Actores
 
-+ Usuarix anónimo `ACT-00`
-+ Usuarix anónimo `ACT-01`
-+ Usuarix anónimo `ACT-02`
++ Usuarix anónimx `ACT-00`
++ Usuarix anónimx `ACT-01`
++ Usuarix anónimx `ACT-02`
 
 ### Descripción del escenario
 
