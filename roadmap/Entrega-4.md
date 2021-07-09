@@ -132,3 +132,23 @@ La implementación del servicio de mensajería permite facilmente agregar y test
 2. `ACT-00` presiona el botón para crear una sala.
 3. `ACT-00` completa el formulario de creación con nombre e identificaor de dirección de url (slug) y presiona el botón crear.
 4. `ACT-00` es redirigidx a la nueva sala.
+
+## `CU-11`
+
+> *Como usuarix quiero recibir notificaciones cuando un video comienza*
+
+### Actores
+
++ Usuarix anónimx `ACT-00`
+
+### Descripción del escenario
+
+`ACT-00` ingresa a una sala, agrega una canción y cuando ésta comienza una notificacion aparece en su escritorio.
+
+### Secuencia de interacciones
+
+> Precondición: `ACT-00` tiene las notificaciones del navegador activadas
+
+1. `ACT-00` ingresa a una sala.
+2. `ACT-00` agrega una canción y espera unos segundos.
+3. La canción comienza y `ACT-00` recibe una notificación con el nombre de la canción que está sonando.
