@@ -157,4 +157,4 @@ La implementación del servicio de mensajería permite facilmente agregar y test
 
 Diapositivas de la presentación:
 
-+ [Diapositivas](Entrega-4-Slides.pdf)
++ [Diapositivas](https://github.com/dj-rumble/dj-rumble-assets/blob/main/Entrega-4-Slides.pdf)
