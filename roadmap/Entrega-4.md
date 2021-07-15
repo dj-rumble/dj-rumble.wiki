@@ -152,3 +152,9 @@ La implementación del servicio de mensajería permite facilmente agregar y test
 1. `ACT-00` ingresa a una sala.
 2. `ACT-00` agrega una canción y espera unos segundos.
 3. La canción comienza y `ACT-00` recibe una notificación con el nombre de la canción que está sonando.
+
+---
+
+Diapositivas de la presentación:
+
++ [Diapositivas](Entrega-4-Slides.pdf)
